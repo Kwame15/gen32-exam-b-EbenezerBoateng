@@ -1,24 +1,69 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-    <title>App</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kumasi Fabric Market</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body>
-    <div>
-        <div>
-            <a href="#">Kumasi Fabric Market</a>
-            <a href="#fabrices">Fabric</a>
-            <a href="#basket">Basket</a>
-        </div>
-    </div>
 
-    <div>
+    <!-- Header -->
+    <header>
+
+        <!-- Navigation -->
+        <nav class="flex justify-between items-center p-4 bg-white shadow-md">
+
+            <!-- Shop Name -->
+            <a href="#" class="text-xl font-bold text-blue-700">
+                Kumasi Fabric Market
+            </a>
+
+            <!-- Navigation Links -->
+            <ul class="hidden md:flex items-center gap-6">
+
+                <li>
+                    <a href="#fabric" class="text-gray-700 hover:text-blue-600">
+                        Fabric
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#basket" class="text-gray-700 hover:text-blue-600">
+                        Basket
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
         <div id="root"></div>
-    </div>
 
-    <div>
-        <p>&copy; 2026 Kumasi Fabric Market</p>
-    </div>
+    </main>
 
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center p-6">
+
+        <p>
+            &copy; 2026 Kumasi Fabric Market. All rights reserved.
+        </p>
+
+    </footer>
+
+    <!-- React Entry Point -->
     <script type="module" src="/src/main.jsx"></script>
+
 </body>
 </html>
